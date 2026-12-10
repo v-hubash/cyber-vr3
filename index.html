@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header class="bg-black fg-white ">
+
+        <nav class="navbar md:navbar-expand bg-1">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">CyberVR</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarDrawerLabel">Меню</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Головна</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Особливості</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link disabled" aria-disabled="true">FAQ</a>
+                            </li>
+                        </ul>
+                        <form class="hstack gap-2" role="search">
+                            <input class="form-control" type="search" placeholder="Пошук" aria-label="Search" />
+                            <button class="btn-solid btn-icon theme-secondary" type="submit">
+                                <svg class="bi" width="16" height="16">
+                                    <use href="#search" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+        <div class="hero-block align-content-center  vh-100 text-center ">
+            <h1>Cyber-VR 2077</h1>
+            <h3>Занурся у нову реальність вже сьогодні</h3>
+            <button data-bs-toggle="dialog" data-bs-target="#exampleDialog" type="button "
+                class="theme-success btn-solid btn-styled rounded-pill">
+                Грати зараз
+            </button>
+        </div>
+
+    </header>
+    <div class="container p-5 text-black bg-light">
+        <h2>Особливості гри</h2>
+        <div class="card text-center" style="width: 18rem;">
+            <div class="card-body">
+                <img src="img/card_1 (5).png" class="card-img" alt="...">
+                <h5 class="mt-2 mb-0 fg-primary">Графіка 4K</h5>
+                <p class="card-text fg-2">Найвища деталізація текстур для повного реалізму.
+                </p>
+            </div>
+        </div>
+
+           <div class="card text-center" style="width: 18rem;">
+            <div class="card-body">
+                <img src="img/card_1 (5).png" class="card-img" alt="...">
+                <h5 class="mt-2 mb-0 fg-primary">Графіка 4K</h5>
+                <p class="card-text fg-2">Найвища деталізація текстур для повного реалізму.
+                </p>
+            </div>
+        </div>
+           <div class="card text-center" style="width: 18rem;">
+            <div class="card-body">
+                <img src="img/card_1 (5).png" class="card-img" alt="...">
+                <h5 class="mt-2 mb-0 fg-primary">Графіка 4K</h5>
+                <p class="card-text fg-2">Найвища деталізація текстур для повного реалізму.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+        <div class="dialog-header">
+            <h1 class="dialog-title" id="exampleDialogLabel">Dialog title</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+        </div>
+        <div class="dialog-body">
+            <p>This is a native dialog element. It uses the browser’s built-in modal behavior for accessibility and
+                focus management.</p>
+        </div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
+            <button type="button" class="btn-solid theme-primary">Save changes</button>
+        </div>
+    </dialog>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
